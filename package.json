@@ -1,0 +1,17 @@
+{
+  "name": "jeoparady_trivia_game",
+  "version": "1.0.0",
+  "description": "Jeopardy Trivia Game allows users to play Jeopardy from their own personalized experiences making it interactive and fun.",
+  "main": "src/game.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://localhost:26831/Coreclue/jeoparady_trivia_game"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
